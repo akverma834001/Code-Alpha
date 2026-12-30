@@ -22,3 +22,16 @@ Download or clone the repository, extract the ZIP if needed, and open a terminal
 | macOS or Linux | `python3 --version` | `python3` |
 
 Use a current Python 3 release. If your installation uses `python`, check that `python --version` reports Python 3 before using that command instead.
+
+## Run one exercise
+
+| Exercise | Windows | macOS or Linux |
+| --- | --- | --- |
+| Hangman | `py -3 "Hangman Game.py"` | `python3 "Hangman Game.py"` |
+| Stock tracker | `py -3 "# Hardcoded stock price dictionary.py"` | `python3 "# Hardcoded stock price dictionary.py"` |
+| JPG organizer | `py -3 "import os.py"` | `python3 "import os.py"` |
+| Chatbot | `py -3 "Simple Chatbot.py"` | `python3 "Simple Chatbot.py"` |
+
+Keep the quotes in these commands. They preserve spaces and the leading `#` in the tracker’s filename. After a program starts, type your answers at its prompts and press Enter.
+
+<!-- Keep the quoted filenames in sync with the repository root. The stock tracker filename begins with a literal # and a space. -->
