@@ -68,3 +68,5 @@ For the example above, the individual values are 540.00 and 330.00. Sum only tho
 <!-- Ticker input is stripped and uppercased before lookup in the sample price dictionary. -->
 
 <!-- A blank ticker repeats the ticker prompt without creating a holding. -->
+
+<!-- The quantity prompt retries after conversion errors. The selected ticker remains the same. -->
