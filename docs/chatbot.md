@@ -10,3 +10,17 @@ The chatbot compares each message against a small list of phrases. It works offl
 | Ask how it is | `how are you`, `how are you?`, `how are you doing` |
 | Ask who it is | `what is your name`, `what's your name`, `who are you` |
 | See the help message | `help`, `what can you do` |
+
+## Why similar messages get different replies
+
+The chatbot trims spaces at both ends and converts letters to lowercase. It keeps punctuation and spaces inside the message.
+
+| Message | Result |
+| --- | --- |
+| `HELLO` | Greeting |
+| `hello!` | Fallback reply |
+| `How are you?` | Recognized question |
+| `Who are you?` | Fallback reply |
+| `who are you` | Introduction |
+
+<!-- The question mark is listed explicitly for “how are you?” only. Keep the contrast in this table when editing the examples. -->
