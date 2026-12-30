@@ -71,3 +71,5 @@ To restore the practice layout, compare filenames in the two folders first, then
 <!-- Extension matching lowercases the filename for comparison and preserves the original filename when moving. -->
 
 <!-- The move count increases after shutil.move returns. A failed move may leave a partial result. -->
+
+<!-- The completion message says .jpg files even though the filter also accepts .jpeg. -->
