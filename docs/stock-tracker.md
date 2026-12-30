@@ -58,3 +58,5 @@ Choose `n` to leave the results in the terminal. Unrecognized save choices also 
 Choose `csv` to write `portfolio_summary.csv`. The first row contains the headings **Stock**, **Quantity**, **Price Per Share** and **Total Value**. The final row begins with `TOTAL`.
 
 For the example above, the individual values are 540.00 and 330.00. Sum only those two holding rows when checking the total. Including the final row would count the same $870 twice.
+
+<!-- For repeated tickers, check both the merged share count and the value at the fixed sample price. The order follows the first entry of each ticker. -->
