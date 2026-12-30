@@ -59,3 +59,5 @@ To play again, rerun the launch command. A new round starts with an empty guess 
 <!-- The word list currently contains python, developer, terminal, program and hangman. Update the examples if that list changes. -->
 
 <!-- The game uses random.choice once per round. Avoid promising a particular word in walkthroughs. -->
+
+<!-- The guessed-letter list preserves the order of accepted guesses, including misses. -->
