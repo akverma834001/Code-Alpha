@@ -59,3 +59,5 @@ To restore the practice layout, compare filenames in the two folders first, then
 <!-- The scan lists only the source directory. A JPG inside a subfolder is outside the scan unless that subfolder is selected as the source. -->
 
 <!-- The source prompt defaults to the working directory, which may differ from the script directory. -->
+
+<!-- The destination prompt joins the supplied name to the source path. Use a simple relative name in examples. -->
