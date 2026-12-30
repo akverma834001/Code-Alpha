@@ -45,3 +45,5 @@ If `bye!` gives a fallback reply, try `bye` without punctuation. The chat histor
 <!-- Keep punctuation in the examples when reviewing responses. The phrase how are you? is recognized, while who are you? uses the fallback. -->
 
 <!-- When checking exit behavior, try bye, goodbye, exit and quit separately. The program trims spaces and ignores letter case before matching. -->
+
+<!-- The greeting branch recognizes hello, hi and hey as complete normalized messages. -->
