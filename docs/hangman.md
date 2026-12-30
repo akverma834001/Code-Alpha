@@ -61,3 +61,5 @@ To play again, rerun the launch command. A new round starts with an empty guess 
 <!-- The game uses random.choice once per round. Avoid promising a particular word in walkthroughs. -->
 
 <!-- The guessed-letter list preserves the order of accepted guesses, including misses. -->
+
+<!-- An invalid input is rejected before the duplicate check. A multi-character guess never enters the history. -->
