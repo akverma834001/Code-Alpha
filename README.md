@@ -62,3 +62,5 @@ Keep the quotes in these commands. They preserve spaces and the leading `#` in t
 <!-- Keep the exercise table aligned with root filenames -->
 
 <!-- Check Windows launcher examples independently of Unix examples -->
+
+<!-- Keep the launch directory consistent across all four commands -->
