@@ -72,3 +72,5 @@ For the example above, the individual values are 540.00 and 330.00. Sum only tho
 <!-- The quantity prompt retries after conversion errors. The selected ticker remains the same. -->
 
 <!-- The portfolio dictionary accumulates quantities for the same ticker across multiple entries. -->
+
+<!-- The sample price dictionary is the source for both displayed prices and holding calculations. -->
