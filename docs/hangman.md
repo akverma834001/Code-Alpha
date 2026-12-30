@@ -53,3 +53,5 @@ For a quick check, enter `b`, `c`, `f`, `j`, `k` and `q` one at a time in a fres
 To play again, rerun the launch command. A new round starts with an empty guess history and six misses available.
 
 <!-- When checking invalid input, try an empty line, two letters and a digit. Each should prompt again without adding a guessed letter. -->
+
+<!-- The current game checks for a win at the start of the next loop iteration. The sixth wrong guess exits the loop immediately. -->
