@@ -60,3 +60,5 @@ Choose `csv` to write `portfolio_summary.csv`. The first row contains the headin
 For the example above, the individual values are 540.00 and 330.00. Sum only those two holding rows when checking the total. Including the final row would count the same $870 twice.
 
 <!-- For repeated tickers, check both the merged share count and the value at the fixed sample price. The order follows the first entry of each ticker. -->
+
+<!-- The CSV includes a TOTAL row after the holdings. Exclude it when summing the Total Value column to avoid counting the portfolio twice. -->
