@@ -24,3 +24,14 @@ The chatbot trims spaces at both ends and converts letters to lowercase. It keep
 | `who are you` | Introduction |
 
 <!-- The question mark is listed explicitly for “how are you?” only. Keep the contrast in this table when editing the examples. -->
+
+## Try a short conversation
+
+| You | Chatbot |
+| --- | --- |
+| hi | Hi there! How can I help you today? |
+| who are you | I'm a simple rule-based chatbot. |
+| tell me a joke | I'm not sure I understand. Type 'help' to see what I can answer. |
+| help | You can greet me, ask how I'm doing, or say 'bye' to exit. |
+
+A fallback reply leaves the conversation open. You can try another phrase immediately. The bot evaluates each line independently.
