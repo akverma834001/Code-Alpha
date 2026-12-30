@@ -29,3 +29,19 @@ If the hidden word is `developer`, a single `e` reveals all three occurrences. T
 Entering `E` after that gives an already-guessed message. It leaves the board and the counter unchanged. The same rule applies when you repeat a wrong guess.
 
 <!-- A repeated letter in the word and a repeated guess by the player are separate cases. -->
+
+## A sample win
+
+Suppose the program picks `python`. The letters below are individual guesses.
+
+| Guess | Board after the guess | Misses left |
+| --- | --- | --- |
+| `p` | `p _ _ _ _ _` | 6 |
+| `a` | `p _ _ _ _ _` | 5 |
+| `y` | `p y _ _ _ _` | 5 |
+| `t` | `p y t _ _ _` | 5 |
+| `h` | `p y t h _ _` | 5 |
+| `o` | `p y t h o _` | 5 |
+| `n` | `p y t h o n` | 5 |
+
+The program prints a congratulations message and exits. Your word can differ because the choice is random.
