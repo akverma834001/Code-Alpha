@@ -35,3 +35,9 @@ The chatbot trims spaces at both ends and converts letters to lowercase. It keep
 | help | You can greet me, ask how I'm doing, or say 'bye' to exit. |
 
 A fallback reply leaves the conversation open. You can try another phrase immediately. The bot evaluates each line independently.
+
+## End the conversation
+
+A blank line produces another input prompt. To end the session, type **bye**, **goodbye**, **exit** or **quit** on its own line. The bot prints “Goodbye! Have a great day!” and returns to the terminal.
+
+If `bye!` gives a fallback reply, try `bye` without punctuation. The chat history lasts only in the terminal display.
