@@ -61,3 +61,5 @@ If `bye!` gives a fallback reply, try `bye` without punctuation. The chat histor
 <!-- The chat loop repeats the normalization used by the response function when checking exit commands. -->
 
 <!-- The response function can be described independently of the terminal loop because it returns a string. -->
+
+<!-- The phrase how are you doing is recognized without punctuation. Use it as a separate example from how are you? -->
