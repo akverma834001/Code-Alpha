@@ -72,3 +72,5 @@ Keep the quotes in these commands. They preserve spaces and the leading `#` in t
 <!-- Keep the safety warning visible when describing the photo exercise -->
 
 <!-- Check the stock export filename in the troubleshooting table -->
+
+<!-- Describe the exercises as terminal programs when updating setup -->
