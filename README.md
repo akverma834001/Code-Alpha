@@ -68,3 +68,5 @@ Keep the quotes in these commands. They preserve spaces and the leading `#` in t
 <!-- Mention Python 3 when updating the prerequisites -->
 
 <!-- Verify the walkthrough links after renaming a guide -->
+
+<!-- Keep the safety warning visible when describing the photo exercise -->
