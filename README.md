@@ -74,3 +74,5 @@ Keep the quotes in these commands. They preserve spaces and the leading `#` in t
 <!-- Check the stock export filename in the troubleshooting table -->
 
 <!-- Describe the exercises as terminal programs when updating setup -->
+
+<!-- Preserve the leading hash when testing the stock launch example -->
