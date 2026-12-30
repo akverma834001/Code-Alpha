@@ -43,3 +43,5 @@ A blank line produces another input prompt. To end the session, type **bye**, **
 If `bye!` gives a fallback reply, try `bye` without punctuation. The chat history lasts only in the terminal display.
 
 <!-- Keep punctuation in the examples when reviewing responses. The phrase how are you? is recognized, while who are you? uses the fallback. -->
+
+<!-- When checking exit behavior, try bye, goodbye, exit and quit separately. The program trims spaces and ignores letter case before matching. -->
