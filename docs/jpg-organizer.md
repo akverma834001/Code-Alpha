@@ -8,3 +8,14 @@ The filename for this exercise is `import os.py`. It moves photos into a destina
 > Test with copies in a separate folder. The program starts moving files immediately after the second prompt. There is no preview or undo step.
 
 For a first run, create a folder called `PhotoTrial` and put a few disposable copies inside it. Keep the originals elsewhere.
+
+## Answer the two folder prompts
+
+| Prompt | Example answer | What Enter alone does |
+| --- | --- | --- |
+| Source folder | `C:\Photos\PhotoTrial` | Uses the terminal’s current folder |
+| Destination folder name | `Selected` | Uses `Organized_JPGs` inside the source |
+
+On macOS or Linux, an absolute source path might look like `/home/sam/PhotoTrial`. Enter the path without surrounding quotes at the program prompt, even if it contains spaces. Use a simple folder name for the destination to keep it inside the source.
+
+<!-- The terminal parses the launch command. The Python input prompts read quote characters literally. -->
