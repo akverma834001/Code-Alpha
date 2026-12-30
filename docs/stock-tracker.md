@@ -13,3 +13,11 @@ The tracker multiplies the quantity of each stock by a fixed sample price in dol
 | AMZN | $130.00 |
 
 <!-- Recalculate the examples whenever the sample price dictionary changes. -->
+
+## Enter a holding
+
+1. Enter a symbol at the ticker prompt. Lowercase `aapl` and uppercase `AAPL` select the same stock.
+2. Enter the quantity at the next prompt. The tracker confirms the addition.
+3. Enter another ticker or type `done` to see the summary.
+
+A blank ticker repeats the prompt. An unknown ticker displays the available symbols. If you type `done` before adding anything, the program exits without offering an export.
