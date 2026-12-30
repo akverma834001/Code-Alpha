@@ -78,3 +78,5 @@ For the example above, the individual values are 540.00 and 330.00. Sum only tho
 <!-- The text report reuses the formatted holding lines from the terminal summary. -->
 
 <!-- The CSV formats prices and holding values to two decimal places. Preserve that precision in examples. -->
+
+<!-- The final CSV record places the portfolio value in the fourth column after TOTAL. -->
