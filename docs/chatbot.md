@@ -59,3 +59,5 @@ If `bye!` gives a fallback reply, try `bye` without punctuation. The chat histor
 <!-- The exit reply is printed before the loop breaks. Include the goodbye line in a full transcript. -->
 
 <!-- The chat loop repeats the normalization used by the response function when checking exit commands. -->
+
+<!-- The response function can be described independently of the terminal loop because it returns a string. -->
