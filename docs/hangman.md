@@ -67,3 +67,5 @@ To play again, rerun the launch command. A new round starts with an empty guess 
 <!-- A single alphabetic character passes the input format check even if it is absent from the selected word. -->
 
 <!-- The display uses spaces between characters. Preserve those spaces when comparing the sample board. -->
+
+<!-- The miss counter starts at zero internally and the display subtracts it from the six-miss limit. -->
