@@ -49,3 +49,5 @@ If `bye!` gives a fallback reply, try `bye` without punctuation. The chat histor
 <!-- The greeting branch recognizes hello, hi and hey as complete normalized messages. -->
 
 <!-- The identity branch includes both what is your name and what's your name. -->
+
+<!-- The help response lists greeting, status and exit as the supported conversation paths. -->
