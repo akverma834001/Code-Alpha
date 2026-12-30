@@ -45,3 +45,12 @@ Keep the quotes in these commands. They preserve spaces and the leading `#` in t
 | A saved report seems missing | Look in the folder where the terminal command ran. |
 | The organizer moved zero photos | Check the source folder itself for JPG or JPEG files. Nested folders are skipped. |
 | A window closes before you see the result | Start the exercise from an open terminal so the output stays visible. |
+
+## Walkthroughs
+
+| Guide | A quick check |
+| --- | --- |
+| [Hangman](docs/hangman.md) | Reveal three letters with one guess and try a repeat. |
+| [Stock tracker](docs/stock-tracker.md) | Turn three purchases into two holdings worth $870 at the sample prices. |
+| [JPG organizer](docs/jpg-organizer.md) | Move two disposable copies and check that a PNG stays behind. |
+| [Chatbot](docs/chatbot.md) | Compare a recognized question with a punctuation mismatch. |
