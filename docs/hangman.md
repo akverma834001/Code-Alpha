@@ -51,3 +51,5 @@ The program prints a congratulations message and exits. Your word can differ bec
 For a quick check, enter `b`, `c`, `f`, `j`, `k` and `q` one at a time in a fresh game. None occurs in the current word list. The sixth miss ends the round and reveals the word.
 
 To play again, rerun the launch command. A new round starts with an empty guess history and six misses available.
+
+<!-- When checking invalid input, try an empty line, two letters and a digit. Each should prompt again without adding a guessed letter. -->
