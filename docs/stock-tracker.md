@@ -64,3 +64,5 @@ For the example above, the individual values are 540.00 and 330.00. Sum only tho
 <!-- The CSV includes a TOTAL row after the holdings. Exclude it when summing the Total Value column to avoid counting the portfolio twice. -->
 
 <!-- The ticker prompt accepts done without asking for a quantity. Keep the sample session in that order. -->
+
+<!-- Ticker input is stripped and uppercased before lookup in the sample price dictionary. -->
