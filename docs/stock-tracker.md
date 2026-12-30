@@ -62,3 +62,5 @@ For the example above, the individual values are 540.00 and 330.00. Sum only tho
 <!-- For repeated tickers, check both the merged share count and the value at the fixed sample price. The order follows the first entry of each ticker. -->
 
 <!-- The CSV includes a TOTAL row after the holdings. Exclude it when summing the Total Value column to avoid counting the portfolio twice. -->
+
+<!-- The ticker prompt accepts done without asking for a quantity. Keep the sample session in that order. -->
