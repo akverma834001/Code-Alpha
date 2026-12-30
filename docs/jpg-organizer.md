@@ -75,3 +75,5 @@ To restore the practice layout, compare filenames in the two folders first, then
 <!-- The completion message says .jpg files even though the filter also accepts .jpeg. -->
 
 <!-- For a practice run, include an unrelated extension to demonstrate that the filter leaves it in place. -->
+
+<!-- Avoid selecting the source folder itself as the destination when testing file conflicts. -->
