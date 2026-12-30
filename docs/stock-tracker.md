@@ -31,3 +31,15 @@ A blank ticker repeats the prompt. An unknown ticker displays the available symb
 | `1.5`, `two` or `done` | Prompts for a whole number. |
 
 The program keeps the selected ticker while you correct the quantity. Once it accepts an entry, there is no undo option. Restart the tracker if a completed entry was wrong.
+
+## Check a total by hand
+
+Enter `AAPL` with quantity `2`, then `MSFT` with quantity `1`, then `aapl` with quantity `1`. Finish with `done`.
+
+| Symbol | Shares | Calculation | Value |
+| --- | ---: | --- | ---: |
+| AAPL | 3 | 3 × $180.00 | $540.00 |
+| MSFT | 1 | 1 × $330.00 | $330.00 |
+| **Total** | **4** | | **$870.00** |
+
+The summary has two stock rows because the second AAPL purchase adds to the first. The total is the value of the holdings at the sample prices.
