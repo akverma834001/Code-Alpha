@@ -80,3 +80,5 @@ For the example above, the individual values are 540.00 and 330.00. Sum only tho
 <!-- The CSV formats prices and holding values to two decimal places. Preserve that precision in examples. -->
 
 <!-- The final CSV record places the portfolio value in the fourth column after TOTAL. -->
+
+<!-- The export choice is stripped and lowercased, so TXT and CSV select the same formats as lowercase. -->
