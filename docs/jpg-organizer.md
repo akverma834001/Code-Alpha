@@ -73,3 +73,5 @@ To restore the practice layout, compare filenames in the two folders first, then
 <!-- The move count increases after shutil.move returns. A failed move may leave a partial result. -->
 
 <!-- The completion message says .jpg files even though the filter also accepts .jpeg. -->
+
+<!-- For a practice run, include an unrelated extension to demonstrate that the filter leaves it in place. -->
