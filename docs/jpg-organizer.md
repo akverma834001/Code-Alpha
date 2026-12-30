@@ -47,3 +47,9 @@ Place copies named `blue.jpg`, `green.JPEG` and `red.png` in `PhotoTrial`. Choos
 | `PhotoTrial/Organized_JPGs` | `blue.jpg` and `green.JPEG` |
 
 The final count should be **2**. Open the destination and check both copies before using the organizer on a larger set.
+
+## Run again or restore the practice folder
+
+With the same source and no new files, the next run should report **0** moves. The JPGs are already inside a subfolder, outside the scan.
+
+To restore the practice layout, compare filenames in the two folders first, then move only the two practice photos back. If an existing filename conflicts, keep both versions under different names until you have checked them.
