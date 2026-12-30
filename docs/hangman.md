@@ -55,3 +55,5 @@ To play again, rerun the launch command. A new round starts with an empty guess 
 <!-- When checking invalid input, try an empty line, two letters and a digit. Each should prompt again without adding a guessed letter. -->
 
 <!-- The current game checks for a win at the start of the next loop iteration. The sixth wrong guess exits the loop immediately. -->
+
+<!-- The word list currently contains python, developer, terminal, program and hangman. Update the examples if that list changes. -->
