@@ -63,3 +63,5 @@ To restore the practice layout, compare filenames in the two folders first, then
 <!-- The destination prompt joins the supplied name to the source path. Use a simple relative name in examples. -->
 
 <!-- The organizer checks whether the source exists before creating the destination directory. -->
+
+<!-- The destination directory is created with exist_ok enabled. An existing directory is reused. -->
