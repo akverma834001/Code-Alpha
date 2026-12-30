@@ -73,3 +73,5 @@ To play again, rerun the launch command. A new round starts with an empty guess 
 <!-- The guessed-letter display says None before the player has entered a valid letter. -->
 
 <!-- Use developer to illustrate repeated letters because the word contains three instances of e. -->
+
+<!-- A completed word is shown before the congratulations message on the next display cycle. -->
