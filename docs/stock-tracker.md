@@ -76,3 +76,5 @@ For the example above, the individual values are 540.00 and 330.00. Sum only tho
 <!-- The sample price dictionary is the source for both displayed prices and holding calculations. -->
 
 <!-- The text report reuses the formatted holding lines from the terminal summary. -->
+
+<!-- The CSV formats prices and holding values to two decimal places. Preserve that precision in examples. -->
