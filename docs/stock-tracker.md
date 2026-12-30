@@ -52,3 +52,9 @@ Choose `n` to leave the results in the terminal. Unrecognized save choices also 
 
 > [!WARNING]
 > Saving again in the same format replaces the earlier report in that folder. Rename a report first if you want to compare two runs.
+
+## Open the CSV in a spreadsheet
+
+Choose `csv` to write `portfolio_summary.csv`. The first row contains the headings **Stock**, **Quantity**, **Price Per Share** and **Total Value**. The final row begins with `TOTAL`.
+
+For the example above, the individual values are 540.00 and 330.00. Sum only those two holding rows when checking the total. Including the final row would count the same $870 twice.
