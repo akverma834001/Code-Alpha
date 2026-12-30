@@ -57,3 +57,5 @@ To restore the practice layout, compare filenames in the two folders first, then
 <!-- For manual checks, use a separate empty destination and copies of the source photos. The organizer moves files and has no undo prompt. -->
 
 <!-- The scan lists only the source directory. A JPG inside a subfolder is outside the scan unless that subfolder is selected as the source. -->
+
+<!-- The source prompt defaults to the working directory, which may differ from the script directory. -->
