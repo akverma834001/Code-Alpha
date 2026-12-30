@@ -35,3 +35,13 @@ Use a current Python 3 release. If your installation uses `python`, check that `
 Keep the quotes in these commands. They preserve spaces and the leading `#` in the tracker’s filename. After a program starts, type your answers at its prompts and press Enter.
 
 <!-- Keep the quoted filenames in sync with the repository root. The stock tracker filename begins with a literal # and a space. -->
+
+## If something looks wrong
+
+| Symptom | First thing to check |
+| --- | --- |
+| Python cannot open a file | Check your current folder and copy the full filename, including spaces. |
+| The tracker keeps asking for a number | Finish the quantity prompt before typing `done`. |
+| A saved report seems missing | Look in the folder where the terminal command ran. |
+| The organizer moved zero photos | Check the source folder itself for JPG or JPEG files. Nested folders are skipped. |
+| A window closes before you see the result | Start the exercise from an open terminal so the output stays visible. |
