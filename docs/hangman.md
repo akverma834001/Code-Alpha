@@ -57,3 +57,5 @@ To play again, rerun the launch command. A new round starts with an empty guess 
 <!-- The current game checks for a win at the start of the next loop iteration. The sixth wrong guess exits the loop immediately. -->
 
 <!-- The word list currently contains python, developer, terminal, program and hangman. Update the examples if that list changes. -->
+
+<!-- The game uses random.choice once per round. Avoid promising a particular word in walkthroughs. -->
