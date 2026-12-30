@@ -55,3 +55,5 @@ With the same source and no new files, the next run should report **0** moves. T
 To restore the practice layout, compare filenames in the two folders first, then move only the two practice photos back. If an existing filename conflicts, keep both versions under different names until you have checked them.
 
 <!-- For manual checks, use a separate empty destination and copies of the source photos. The organizer moves files and has no undo prompt. -->
+
+<!-- The scan lists only the source directory. A JPG inside a subfolder is outside the scan unless that subfolder is selected as the source. -->
