@@ -21,3 +21,13 @@ The tracker multiplies the quantity of each stock by a fixed sample price in dol
 3. Enter another ticker or type `done` to see the summary.
 
 A blank ticker repeats the prompt. An unknown ticker displays the available symbols. If you type `done` before adding anything, the program exits without offering an export.
+
+## Quantity checks
+
+| Entry | Result |
+| --- | --- |
+| `3` | Adds three shares. |
+| `0` or `-2` | Prompts for a positive quantity. |
+| `1.5`, `two` or `done` | Prompts for a whole number. |
+
+The program keeps the selected ticker while you correct the quantity. Once it accepts an entry, there is no undo option. Restart the tracker if a completed entry was wrong.
