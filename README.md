@@ -58,3 +58,5 @@ Keep the quotes in these commands. They preserve spaces and the leading `#` in t
 <!-- The launch commands assume the terminal is in the repository root. If Python reports that it cannot open a file, check the current directory first. -->
 
 <!-- The stock filename begins with #. Keep the filename quoted in shell commands so the shell does not treat it as a comment. -->
+
+<!-- Keep the exercise table aligned with root filenames -->
