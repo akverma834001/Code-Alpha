@@ -47,3 +47,5 @@ If `bye!` gives a fallback reply, try `bye` without punctuation. The chat histor
 <!-- When checking exit behavior, try bye, goodbye, exit and quit separately. The program trims spaces and ignores letter case before matching. -->
 
 <!-- The greeting branch recognizes hello, hi and hey as complete normalized messages. -->
+
+<!-- The identity branch includes both what is your name and what's your name. -->
