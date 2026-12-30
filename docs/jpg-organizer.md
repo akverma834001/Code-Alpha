@@ -61,3 +61,5 @@ To restore the practice layout, compare filenames in the two folders first, then
 <!-- The source prompt defaults to the working directory, which may differ from the script directory. -->
 
 <!-- The destination prompt joins the supplied name to the source path. Use a simple relative name in examples. -->
+
+<!-- The organizer checks whether the source exists before creating the destination directory. -->
