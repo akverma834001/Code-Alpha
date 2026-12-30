@@ -19,3 +19,14 @@ For a first run, create a folder called `PhotoTrial` and put a few disposable co
 On macOS or Linux, an absolute source path might look like `/home/sam/PhotoTrial`. Enter the path without surrounding quotes at the program prompt, even if it contains spaces. Use a simple folder name for the destination to keep it inside the source.
 
 <!-- The terminal parses the launch command. The Python input prompts read quote characters literally. -->
+
+## Which files move?
+
+| Example in the source folder | Result |
+| --- | --- |
+| `portrait.jpg`, `GROUP.JPEG`, `street.JpG` | Moved |
+| `chart.png`, `scan.webp`, `photo.jpg.txt` | Left in place |
+| `album/portrait.jpg` | Left in its subfolder |
+| A folder named `archive.jpg` | Left in place |
+
+The organizer checks the end of each filename. It does not inspect image contents or convert file formats.
