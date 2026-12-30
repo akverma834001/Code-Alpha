@@ -69,3 +69,5 @@ To play again, rerun the launch command. A new round starts with an empty guess 
 <!-- The display uses spaces between characters. Preserve those spaces when comparing the sample board. -->
 
 <!-- The miss counter starts at zero internally and the display subtracts it from the six-miss limit. -->
+
+<!-- The guessed-letter display says None before the player has entered a valid letter. -->
