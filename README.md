@@ -76,3 +76,5 @@ Keep the quotes in these commands. They preserve spaces and the leading `#` in t
 <!-- Describe the exercises as terminal programs when updating setup -->
 
 <!-- Preserve the leading hash when testing the stock launch example -->
+
+<!-- Keep example commands free of machine-specific absolute paths -->
