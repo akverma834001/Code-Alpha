@@ -65,3 +65,5 @@ To play again, rerun the launch command. A new round starts with an empty guess 
 <!-- An invalid input is rejected before the duplicate check. A multi-character guess never enters the history. -->
 
 <!-- A single alphabetic character passes the input format check even if it is absent from the selected word. -->
+
+<!-- The display uses spaces between characters. Preserve those spaces when comparing the sample board. -->
