@@ -55,3 +55,5 @@ If `bye!` gives a fallback reply, try `bye` without punctuation. The chat histor
 <!-- The fallback message suggests typing help. Keep that guidance in the sample dialogue. -->
 
 <!-- Whitespace-only input is skipped by the chat loop before a response is generated. -->
+
+<!-- The exit reply is printed before the loop breaks. Include the goodbye line in a full transcript. -->
