@@ -41,3 +41,5 @@ A fallback reply leaves the conversation open. You can try another phrase immedi
 A blank line produces another input prompt. To end the session, type **bye**, **goodbye**, **exit** or **quit** on its own line. The bot prints “Goodbye! Have a great day!” and returns to the terminal.
 
 If `bye!` gives a fallback reply, try `bye` without punctuation. The chat history lasts only in the terminal display.
+
+<!-- Keep punctuation in the examples when reviewing responses. The phrase how are you? is recognized, while who are you? uses the fallback. -->
