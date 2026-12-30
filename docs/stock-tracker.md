@@ -66,3 +66,5 @@ For the example above, the individual values are 540.00 and 330.00. Sum only tho
 <!-- The ticker prompt accepts done without asking for a quantity. Keep the sample session in that order. -->
 
 <!-- Ticker input is stripped and uppercased before lookup in the sample price dictionary. -->
+
+<!-- A blank ticker repeats the ticker prompt without creating a holding. -->
