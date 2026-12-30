@@ -21,3 +21,11 @@ Each underscore hides one letter. The program draws a word from five choices at 
 
 > [!TIP]
 > A correct letter leaves the miss counter unchanged. You can make more than six guesses in a round.
+
+## Repeated letters
+
+If the hidden word is `developer`, a single `e` reveals all three occurrences. The board becomes `_ e _ e _ _ _ e _`.
+
+Entering `E` after that gives an already-guessed message. It leaves the board and the counter unchanged. The same rule applies when you repeat a wrong guess.
+
+<!-- A repeated letter in the word and a repeated guess by the player are separate cases. -->
