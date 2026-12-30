@@ -30,3 +30,9 @@ On macOS or Linux, an absolute source path might look like `/home/sam/PhotoTrial
 | A folder named `archive.jpg` | Left in place |
 
 The organizer checks the end of each filename. It does not inspect image contents or convert file formats.
+
+## Check the destination first
+
+Use an empty destination with a different name from the source. If both folders contain `photo.jpg`, the move can overwrite the existing file or raise an error, depending on the system.
+
+To keep both photos, rename one copy before starting. If the source is missing, the program prints an error. If a move fails partway through, inspect both folders before trying again.
