@@ -70,3 +70,5 @@ Keep the quotes in these commands. They preserve spaces and the leading `#` in t
 <!-- Verify the walkthrough links after renaming a guide -->
 
 <!-- Keep the safety warning visible when describing the photo exercise -->
+
+<!-- Check the stock export filename in the troubleshooting table -->
