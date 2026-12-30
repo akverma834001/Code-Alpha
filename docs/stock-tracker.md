@@ -1,0 +1,15 @@
+# Stock portfolio tracker
+
+[Back to the launch commands](../README.md#run-one-exercise)
+
+The tracker multiplies the quantity of each stock by a fixed sample price in dollars. These exercise values stay the same between runs and do not follow the market.
+
+| Symbol | Sample price per share |
+| --- | ---: |
+| AAPL | $180.00 |
+| TSLA | $250.00 |
+| GOOGL | $140.00 |
+| MSFT | $330.00 |
+| AMZN | $130.00 |
+
+<!-- Recalculate the examples whenever the sample price dictionary changes. -->
