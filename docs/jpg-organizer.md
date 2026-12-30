@@ -36,3 +36,14 @@ The organizer checks the end of each filename. It does not inspect image content
 Use an empty destination with a different name from the source. If both folders contain `photo.jpg`, the move can overwrite the existing file or raise an error, depending on the system.
 
 To keep both photos, rename one copy before starting. If the source is missing, the program prints an error. If a move fails partway through, inspect both folders before trying again.
+
+## A small practice run
+
+Place copies named `blue.jpg`, `green.JPEG` and `red.png` in `PhotoTrial`. Choose that folder as the source and press Enter at the destination prompt.
+
+| Location after the run | Expected contents |
+| --- | --- |
+| `PhotoTrial` | `red.png` and the new folder |
+| `PhotoTrial/Organized_JPGs` | `blue.jpg` and `green.JPEG` |
+
+The final count should be **2**. Open the destination and check both copies before using the organizer on a larger set.
