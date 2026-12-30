@@ -70,3 +70,5 @@ For the example above, the individual values are 540.00 and 330.00. Sum only tho
 <!-- A blank ticker repeats the ticker prompt without creating a holding. -->
 
 <!-- The quantity prompt retries after conversion errors. The selected ticker remains the same. -->
+
+<!-- The portfolio dictionary accumulates quantities for the same ticker across multiple entries. -->
