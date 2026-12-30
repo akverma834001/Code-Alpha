@@ -66,3 +66,5 @@ Keep the quotes in these commands. They preserve spaces and the leading `#` in t
 <!-- Keep the launch directory consistent across all four commands -->
 
 <!-- Mention Python 3 when updating the prerequisites -->
+
+<!-- Verify the walkthrough links after renaming a guide -->
