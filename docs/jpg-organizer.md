@@ -69,3 +69,5 @@ To restore the practice layout, compare filenames in the two folders first, then
 <!-- The scan uses os.listdir on the source directory and checks each entry with os.path.isfile. -->
 
 <!-- Extension matching lowercases the filename for comparison and preserves the original filename when moving. -->
+
+<!-- The move count increases after shutil.move returns. A failed move may leave a partial result. -->
