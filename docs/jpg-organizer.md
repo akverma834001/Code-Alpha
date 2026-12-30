@@ -67,3 +67,5 @@ To restore the practice layout, compare filenames in the two folders first, then
 <!-- The destination directory is created with exist_ok enabled. An existing directory is reused. -->
 
 <!-- The scan uses os.listdir on the source directory and checks each entry with os.path.isfile. -->
+
+<!-- Extension matching lowercases the filename for comparison and preserves the original filename when moving. -->
