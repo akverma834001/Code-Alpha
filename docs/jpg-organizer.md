@@ -35,6 +35,8 @@ On macOS or Linux, an absolute source path might look like `/home/sam/PhotoTrial
 
 The organizer checks the end of each filename. It does not inspect image contents or convert file formats.
 
+<!-- Inspect the destination for matching filenames before moving photos. -->
+
 ## Check the destination first
 
 Use an empty destination with a different name from the source. If both folders contain `photo.jpg`, the move can overwrite the existing file or raise an error, depending on the system.
