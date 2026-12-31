@@ -40,6 +40,8 @@ Keep the quotes in these commands. They preserve spaces and the leading `#` in t
 
 <!-- Keep the quoted filenames in sync with the repository root. The stock tracker filename begins with a literal # and a space. -->
 
+<!-- Check the working directory first when a launch command cannot find its file. -->
+
 ## If something looks wrong
 
 | Symptom | First thing to check |
