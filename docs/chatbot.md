@@ -40,6 +40,8 @@ The chatbot trims spaces at both ends and converts letters to lowercase. It keep
 
 A fallback reply leaves the conversation open. You can try another phrase immediately. The bot evaluates each line independently.
 
+<!-- Exit phrases are matched without extra punctuation. -->
+
 ## End the conversation
 
 A blank line produces another input prompt. To end the session, type **bye**, **goodbye**, **exit** or **quit** on its own line. The bot prints “Goodbye! Have a great day!” and returns to the terminal.
