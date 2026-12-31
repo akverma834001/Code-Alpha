@@ -10,6 +10,8 @@ Each underscore hides one letter. The program draws a word from five choices at 
 | Incorrect guesses left | How many more misses you can make |
 | Guessed letters | The distinct letters you have tried, in order |
 
+<!-- Invalid entries leave the number of misses unchanged. -->
+
 ## Which inputs count?
 
 | Input | What happens |
