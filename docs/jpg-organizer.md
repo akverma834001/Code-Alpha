@@ -22,6 +22,8 @@ On macOS or Linux, an absolute source path might look like `/home/sam/PhotoTrial
 
 <!-- The terminal parses the launch command. The Python input prompts read quote characters literally. -->
 
+<!-- The filename extension is checked without regard to letter case. -->
+
 ## Which files move?
 
 | Example in the source folder | Result |
