@@ -9,6 +9,8 @@ The filename for this exercise is `import os.py`. It moves photos into a destina
 
 For a first run, create a folder called `PhotoTrial` and put a few disposable copies inside it. Keep the originals elsewhere.
 
+<!-- Pressing Enter accepts the default for each folder prompt. -->
+
 ## Answer the two folder prompts
 
 | Prompt | Example answer | What Enter alone does |
