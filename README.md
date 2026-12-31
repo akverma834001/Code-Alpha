@@ -12,6 +12,8 @@ Four small programs to run in a terminal. Start with the chatbot for a quick con
 > [!CAUTION]
 > Use copies of photos when trying the organizer. It moves files as soon as you finish the prompts.
 
+<!-- The launcher examples assume Python 3 is installed. -->
+
 ## Before you start
 
 Download or clone the repository, extract the ZIP if needed, and open a terminal in the folder containing the four Python files. These exercises use the Python standard library.
