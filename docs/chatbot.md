@@ -11,6 +11,8 @@ The chatbot compares each message against a small list of phrases. It works offl
 | Ask who it is | `what is your name`, `what's your name`, `who are you` |
 | See the help message | `help`, `what can you do` |
 
+<!-- Matching ignores capitalization and surrounding spaces. -->
+
 ## Why similar messages get different replies
 
 The chatbot trims spaces at both ends and converts letters to lowercase. It keeps punctuation and spaces inside the message.
