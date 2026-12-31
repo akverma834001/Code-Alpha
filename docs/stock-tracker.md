@@ -14,6 +14,8 @@ The tracker multiplies the quantity of each stock by a fixed sample price in dol
 
 <!-- Recalculate the examples whenever the sample price dictionary changes. -->
 
+<!-- The listed prices are fixed examples. -->
+
 ## Enter a holding
 
 1. Enter a symbol at the ticker prompt. Lowercase `aapl` and uppercase `AAPL` select the same stock.
