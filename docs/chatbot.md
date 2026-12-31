@@ -27,6 +27,8 @@ The chatbot trims spaces at both ends and converts letters to lowercase. It keep
 
 <!-- The question mark is listed explicitly for “how are you?” only. Keep the contrast in this table when editing the examples. -->
 
+<!-- Try the example messages one line at a time. -->
+
 ## Try a short conversation
 
 | You | Chatbot |
