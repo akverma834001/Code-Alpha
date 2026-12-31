@@ -52,6 +52,8 @@ Suppose the program picks `python`. The letters below are individual guesses.
 
 The program prints a congratulations message and exits. Your word can differ because the choice is random.
 
+<!-- Restart the program to test a fresh round. -->
+
 ## Check the end of a round
 
 For a quick check, enter `b`, `c`, `f`, `j`, `k` and `q` one at a time in a fresh game. None occurs in the current word list. The sixth miss ends the round and reveals the word.
