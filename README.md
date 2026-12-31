@@ -25,6 +25,8 @@ Download or clone the repository, extract the ZIP if needed, and open a terminal
 
 Use a current Python 3 release. If your installation uses `python`, check that `python --version` reports Python 3 before using that command instead.
 
+<!-- Run the command for your operating system from the repository root. -->
+
 ## Run one exercise
 
 | Exercise | Windows | macOS or Linux |
