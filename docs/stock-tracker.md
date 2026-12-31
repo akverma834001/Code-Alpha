@@ -24,6 +24,8 @@ The tracker multiplies the quantity of each stock by a fixed sample price in dol
 
 A blank ticker repeats the prompt. An unknown ticker displays the available symbols. If you type `done` before adding anything, the program exits without offering an export.
 
+<!-- The ticker stays selected while an invalid quantity is corrected. -->
+
 ## Quantity checks
 
 | Entry | Result |
