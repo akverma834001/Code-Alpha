@@ -36,6 +36,8 @@ A blank ticker repeats the prompt. An unknown ticker displays the available symb
 
 The program keeps the selected ticker while you correct the quantity. Once it accepts an entry, there is no undo option. Restart the tracker if a completed entry was wrong.
 
+<!-- Repeated purchases of the same ticker are combined. -->
+
 ## Check a total by hand
 
 Enter `AAPL` with quantity `2`, then `MSFT` with quantity `1`, then `aapl` with quantity `1`. Finish with `done`.
