@@ -34,6 +34,8 @@ Entering `E` after that gives an already-guessed message. It leaves the board an
 
 <!-- A repeated letter in the word and a repeated guess by the player are separate cases. -->
 
+<!-- The sample assumes the hidden word is python. -->
+
 ## A sample win
 
 Suppose the program picks `python`. The letters below are individual guesses.
