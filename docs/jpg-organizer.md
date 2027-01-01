@@ -11,6 +11,8 @@ For a first run, create a folder called `PhotoTrial` and put a few disposable co
 
 <!-- Pressing Enter accepts the default for each folder prompt. -->
 
+<!-- The source check tests whether the path exists, rather than whether it is a directory; supplying the path of an existing regular file is not a valid scan. -->
+
 ## Answer the two folder prompts
 
 | Prompt | Example answer | What Enter alone does |
