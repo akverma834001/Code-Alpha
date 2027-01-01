@@ -56,6 +56,8 @@ The summary has two stock rows because the second AAPL purchase adds to the firs
 
 <!-- Text totals use thousands separators when needed, while CSV values use fixed decimal formatting without thousands separators. -->
 
+<!-- File writes are not wrapped in an exception handler, so a permissions error should not be mistaken for a successful report save. -->
+
 ## Save a readable summary
 
 At the save prompt, `txt` creates `portfolio_summary.txt` in the folder where you started the program. The report includes each symbol, quantity, unit price, holding value and overall total.
