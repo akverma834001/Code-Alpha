@@ -43,6 +43,8 @@ The organizer checks the end of each filename. It does not inspect image content
 
 <!-- Inspect the destination for matching filenames before moving photos. -->
 
+<!-- A symbolic link to a regular file can satisfy os.path.isfile; use ordinary disposable photo copies when testing predictable move behavior. -->
+
 ## Check the destination first
 
 Use an empty destination with a different name from the source. If both folders contain `photo.jpg`, the move can overwrite the existing file or raise an error, depending on the system.
