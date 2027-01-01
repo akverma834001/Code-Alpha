@@ -46,6 +46,8 @@ A fallback reply leaves the conversation open. You can try another phrase immedi
 
 <!-- Exit phrases are matched without extra punctuation. -->
 
+<!-- A terminal EOF or keyboard interrupt is not handled as a chatbot exit phrase; use a supported phrase to verify the normal goodbye response. -->
+
 ## End the conversation
 
 A blank line produces another input prompt. To end the session, type **bye**, **goodbye**, **exit** or **quit** on its own line. The bot prints “Goodbye! Have a great day!” and returns to the terminal.
