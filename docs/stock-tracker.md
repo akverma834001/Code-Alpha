@@ -54,6 +54,8 @@ Enter `AAPL` with quantity `2`, then `MSFT` with quantity `1`, then `aapl` with 
 
 The summary has two stock rows because the second AAPL purchase adds to the first. The total is the value of the holdings at the sample prices.
 
+<!-- Text totals use thousands separators when needed, while CSV values use fixed decimal formatting without thousands separators. -->
+
 ## Save a readable summary
 
 At the save prompt, `txt` creates `portfolio_summary.txt` in the folder where you started the program. The report includes each symbol, quantity, unit price, holding value and overall total.
