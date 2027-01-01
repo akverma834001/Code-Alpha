@@ -40,6 +40,8 @@ Entering `E` after that gives an already-guessed message. It leaves the board an
 
 <!-- The sample assumes the hidden word is python. -->
 
+<!-- For a deterministic test of this example, control random.choice in the test harness so the selected word is python. -->
+
 ## A sample win
 
 Suppose the program picks `python`. The letters below are individual guesses.
