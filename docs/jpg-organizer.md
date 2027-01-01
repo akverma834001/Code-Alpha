@@ -62,6 +62,8 @@ Place copies named `blue.jpg`, `green.JPEG` and `red.png` in `PhotoTrial`. Choos
 
 The final count should be **2**. Open the destination and check both copies before using the organizer on a larger set.
 
+<!-- For a repeatability test, add one new eligible file after the first run and verify the second run reports one rather than recounting the existing destination files. -->
+
 ## Run again or restore the practice folder
 
 With the same source and no new files, the next run should report **0** moves. The JPGs are already inside a subfolder, outside the scan.
