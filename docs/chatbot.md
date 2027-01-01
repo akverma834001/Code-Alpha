@@ -31,6 +31,8 @@ The chatbot trims spaces at both ends and converts letters to lowercase. It keep
 
 <!-- Try the example messages one line at a time. -->
 
+<!-- The response function can return the fallback when called with an empty string directly, while the interactive loop skips a blank message before calling it. -->
+
 ## Try a short conversation
 
 | You | Chatbot |
