@@ -40,6 +40,8 @@ The program keeps the selected ticker while you correct the quantity. Once it ac
 
 <!-- Repeated purchases of the same ticker are combined. -->
 
+<!-- Because the tracker aggregates shares, the order of the two AAPL entries should not affect the final holding count or total. -->
+
 ## Check a total by hand
 
 Enter `AAPL` with quantity `2`, then `MSFT` with quantity `1`, then `aapl` with quantity `1`. Finish with `done`.
