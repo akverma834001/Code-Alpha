@@ -28,6 +28,8 @@ On macOS or Linux, an absolute source path might look like `/home/sam/PhotoTrial
 
 <!-- The filename extension is checked without regard to letter case. -->
 
+<!-- The filter relies on a filename suffix, so a disposable text file renamed with a JPG extension is also selected; it is not evidence of image validity. -->
+
 ## Which files move?
 
 | Example in the source folder | Result |
