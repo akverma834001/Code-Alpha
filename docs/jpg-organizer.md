@@ -13,6 +13,8 @@ For a first run, create a folder called `PhotoTrial` and put a few disposable co
 
 <!-- The source check tests whether the path exists, rather than whether it is a directory; supplying the path of an existing regular file is not a valid scan. -->
 
+<!-- An absolute destination input can override the source prefix when joined by os.path.join; keep examples relative to the disposable source directory. -->
+
 ## Answer the two folder prompts
 
 | Prompt | Example answer | What Enter alone does |
