@@ -12,6 +12,8 @@ Each underscore hides one letter. The program draws a word from five choices at 
 
 <!-- Invalid entries leave the number of misses unchanged. -->
 
+<!-- Python str.isalpha also accepts non-ASCII letters; an accented single letter can pass validation and still be a miss against the current ASCII word list. -->
+
 ## Which inputs count?
 
 | Input | What happens |
