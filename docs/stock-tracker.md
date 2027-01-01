@@ -65,6 +65,8 @@ Choose `n` to leave the results in the terminal. Unrecognized save choices also 
 > [!WARNING]
 > Saving again in the same format replaces the earlier report in that folder. Rename a report first if you want to compare two runs.
 
+<!-- The TOTAL record currently contains a leading space before its numeric value; spreadsheet checks may need to trim that cell before numeric conversion. -->
+
 ## Open the CSV in a spreadsheet
 
 Choose `csv` to write `portfolio_summary.csv`. The first row contains the headings **Stock**, **Quantity**, **Price Per Share** and **Total Value**. The final row begins with `TOTAL`.
