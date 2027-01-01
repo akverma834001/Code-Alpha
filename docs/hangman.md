@@ -28,6 +28,8 @@ Each underscore hides one letter. The program draws a word from five choices at 
 
 <!-- A repeated guess does not use another miss. -->
 
+<!-- A useful regression check is to guess the same absent letter twice, once in uppercase, and confirm the count drops only once. -->
+
 ## Repeated letters
 
 If the hidden word is `developer`, a single `e` reveals all three occurrences. The board becomes `_ e _ e _ _ _ e _`.
