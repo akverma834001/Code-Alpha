@@ -14,6 +14,8 @@ Each underscore hides one letter. The program draws a word from five choices at 
 
 <!-- Python str.isalpha also accepts non-ASCII letters; an accented single letter can pass validation and still be a miss against the current ASCII word list. -->
 
+<!-- The terminal input loop does not handle EOF or keyboard interruption explicitly; use a completed round when recording the normal end-of-game output. -->
+
 ## Which inputs count?
 
 | Input | What happens |
