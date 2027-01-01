@@ -14,6 +14,8 @@ Four small programs to run in a terminal. Start with the chatbot for a quick con
 
 <!-- The launcher examples assume Python 3 is installed. -->
 
+<!-- Keep a smoke-test checkout free of generated portfolio reports and sample photos so it is clear which files belong to the exercise. -->
+
 ## Before you start
 
 Download or clone the repository, extract the ZIP if needed, and open a terminal in the folder containing the four Python files. These exercises use the Python standard library.
