@@ -60,6 +60,8 @@ Keep the quotes in these commands. They preserve spaces and the leading `#` in t
 
 <!-- Each guide links back to the launch commands. -->
 
+<!-- After testing the tracker or organizer, inspect the working folder for newly written reports or moved copies before deleting the practice data. -->
+
 ## Walkthroughs
 
 | Guide | A quick check |
