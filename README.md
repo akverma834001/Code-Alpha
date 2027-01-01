@@ -42,6 +42,8 @@ Keep the quotes in these commands. They preserve spaces and the leading `#` in t
 
 <!-- Check the working directory first when a launch command cannot find its file. -->
 
+<!-- For a launch smoke test, use an interactive terminal and enter at least one valid response; reaching an input prompt alone does not verify the exercise's main behavior. -->
+
 ## If something looks wrong
 
 | Symptom | First thing to check |
