@@ -13,6 +13,8 @@ The chatbot compares each message against a small list of phrases. It works offl
 
 <!-- Matching ignores capitalization and surrounding spaces. -->
 
+<!-- Typing how  are you with two internal spaces gives the fallback; strip removes only the surrounding whitespace. -->
+
 ## Why similar messages get different replies
 
 The chatbot trims spaces at both ends and converts letters to lowercase. It keeps punctuation and spaces inside the message.
