@@ -33,6 +33,8 @@ The chatbot trims spaces at both ends and converts letters to lowercase. It keep
 
 <!-- The response function can return the fallback when called with an empty string directly, while the interactive loop skips a blank message before calling it. -->
 
+<!-- The main guard prevents the interactive prompt from starting on import, allowing the response function to be tested directly without a terminal conversation. -->
+
 ## Try a short conversation
 
 | You | Chatbot |
