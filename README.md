@@ -46,6 +46,8 @@ Keep the quotes in these commands. They preserve spaces and the leading `#` in t
 
 <!-- For a launch smoke test, use an interactive terminal and enter at least one valid response; reaching an input prompt alone does not verify the exercise's main behavior. -->
 
+<!-- When recording a launch problem, include the command and Python version, but redact private absolute paths from any shared screenshot. -->
+
 ## If something looks wrong
 
 | Symptom | First thing to check |
