@@ -60,6 +60,8 @@ The program prints a congratulations message and exits. Your word can differ bec
 
 <!-- Restart the program to test a fresh round. -->
 
+<!-- The win branch returns from play_hangman, while the loss path finishes after the loop; both complete the current round without a replay prompt. -->
+
 ## Check the end of a round
 
 For a quick check, enter `b`, `c`, `f`, `j`, `k` and `q` one at a time in a fresh game. None occurs in the current word list. The sixth miss ends the round and reveals the word.
