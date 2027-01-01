@@ -26,6 +26,8 @@ A blank ticker repeats the prompt. An unknown ticker displays the available symb
 
 <!-- The ticker stays selected while an invalid quantity is corrected. -->
 
+<!-- The int conversion accepts inputs such as +3 and 003; the stored quantity is the integer 3, not the original string. -->
+
 ## Quantity checks
 
 | Entry | Result |
